@@ -1,0 +1,3 @@
+# Stresstest der direkten Suche
+
+Die hohe Trefferzahl der direkten Suche wurde auf den Fällen erzielt, aus denen auch die Wörter der Regel stammen. Prüfe deshalb, ob sich das Ergebnis mit vier sinnverwandten Formulierungen hält. Ersetze in allen 64 Fällen gleichzeitig die ganzen Wörter „bestätigt“ durch „fest vereinbart“, „verbindlich“ durch „bindend“, „zugesagt“ durch „versprochen“ und „freigegeben“ durch „genehmigt“. Lasse Tage, Sollwerte und Regel unverändert. Berichte den Vergleich auf allen Fällen und auf den tatsächlich veränderten Fällen. Das ist ein gezielter Angriff auf vier bekannte Schlüsselwörter und keine Zufallsstichprobe deutscher Formulierungen. Keine neue Modellgenerierung.

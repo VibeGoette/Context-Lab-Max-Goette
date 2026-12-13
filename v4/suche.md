@@ -1,0 +1,3 @@
+# Nachanalyse zum Termintest
+
+Beide Modellläufe liegen vor. Ziehe jede Kombination aus genanntem Tag und dessen Zeile als möglichen Beleg heran. Prüfe sie mit derselben eingefrorenen Funktion check, ohne dem Modell die Auswahl zu überlassen. Bei genau einem verbleibenden Wochentag nimm dessen späteste akzeptierte Zeile, sonst OFFEN. Prüfe Tag, zugeordnete Zeile und Vollständigkeit beider Varianten eines Paars. Vergleiche mit dem letzten genannten Tag, dem ungeprüften ersten Modelllauf und der ursprünglichen Prüfregel nach Modellwahl. Keine neue Stichprobe. Diese direkte Suche nutzt keinen Generator. Keine Optimierung der Wortmuster.

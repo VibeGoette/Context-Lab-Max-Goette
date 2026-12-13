@@ -1,0 +1,9 @@
+# Folgeversuch · 13. Dezember 2026
+
+Nach Auswertung des offiziellen Testteils. Das stärkere Verfahren deckt mehr markierten Text ab, verfehlt jedoch 52 der 244 Fragen vollständig. Ein Treffer je Frage und viele Wörter pro Frage sind verschiedene Ziele.
+
+Idee. Ein Teil der vier Plätze bleibt für den stärksten direkten Treffer aus BM25 und Sprecheranteil reserviert. Die anderen Plätze erhalten den höchsten Wert einschließlich Nachbarschaft. Ein zweiter Kandidat hält zwischen direkten Treffern mindestens einen Block frei, um verschiedene Themen abzudecken. Ausgelassene Blöcke können über die zweite Liste zurückkehren. Die Methode greift weder auf IDF des Trainingskorpus noch auf neuronale Netze zu. Keine neuen Modellgewichte.
+
+Auf den 237 Validierungsfragen werden ein bis drei Plätze, mit bzw. ohne Abstand, geprüft. Wähle die wenigsten vollständigen Fehlschläge bei höchstens zwei Prozentpunkten Verlust des mittleren markierten Anteils gegenüber dem Verfahren ohne Reservierung. Bei Gleichstand ist mehr markierter Text besser, danach kleinere Anzahl und kein erzwungener Abstand. Die Grenze entspricht etwa zehn von 512 Plätzen und ist eine technische Setzung. Prüfe die gewählte Variante zusätzlich anhand der bisher nicht für die Auswahl oder Bewertung benutzten 1.095 spezifischen Fragen der 162 offiziellen Trainingssitzungen. Die Transkripte dienten bereits dem separaten neuronalen Training. Für diese neue rein lexikalische Methode sind die Fragen und ihre Zielspannen ungenutzte Bewertungsdaten. Kein unabhängiger Korpus.
+
+Beide Bedingungen müssen erfüllt sein. Das 95-%-Intervall der Differenz für volle Fehlschläge muss unter null liegen und die Untergrenze der Differenz beim markierten Anteil über minus zwei Prozentpunkten. Jeweils 10.000 gepaarte Ziehungen ganzer Sitzungen, Seed 20261214. Kontrollwerte ohne Reservierung, nur direkte Zuordnung, BM25. Keine Neuwahl nach diesem Vergleich.

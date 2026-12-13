@@ -1,0 +1,3 @@
+# Explorative zweite Fassung, nach Sichtung der 64 Fälle
+
+Im ersten Versuch erschienen Rollennamen und häufig die erste Zeile. Die Prüfregel opferte 6 von 15 richtigen Tagesangaben. Diese Fassung prüft eine mögliche Ursache. Sie nennt die erlaubten Tage aus dem Verlauf ausdrücklich, zeigt das Antwortformat mit einem unabhängigen Beispiel, platziert die Frage vor den Aussagen und fordert eine Prüfung von hinten. Reihenfolge der Daten, Modell, Fälle, Temperatur, Zählweise und Belegregel bleiben gleich. Die Änderungen werden als Bündel geprüft, die vollständigen Ausgaben gespeichert. Keine neue Stichprobe. Vergleiche richtige, falsch zugesagte und fehlende Antworten, Kosten der Regel bei derselben 80-Prozent-Grenze. Auch gescheiterte Varianten behalten.

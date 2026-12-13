@@ -1,0 +1,5 @@
+# Ergänzung vor der Auswertung
+
+Bei der Kontrolle der ersten 145 Modelltexte fiel auf, dass FLAN-T5 die redaktionellen Markierungen des Transkripts als Antwort wiederholt. Ein zweiter, explorativer Durchgang entfernt deshalb die sechs Annotationstypen in geschweiften Klammern aus beiden Auszügen. Die Information über den Sprecher bleibt erhalten. Beiträge, die danach leer sind, entfallen. Kein Auffüllen der Lücken, keine neue Suche, kein Wechsel von Prompt oder Modell. Die markierten Textstellen und ursprünglichen 512 Plätze bleiben für den Auswahlvergleich unverändert. Bereinigt wird erst nach Auswahl der Blöcke. Identische Eingaben verwenden die gespeicherte Ausgabe. Wenn der Mittelwert steigt, prüfen wir, ob sich auch der paarweise Vorteil der neuen Suche ändert.
+
+Zusätzlich werden gleich lange Auszüge mit exakt 512 Wörtern auf beiden Seiten geprüft. Ein kurzer letzter Block kann sonst das Ergebnis beeinflussen. Die Effektgrößen und Intervalle werden vollständig berichtet, einschließlich negativer Werte. Die Zusatzanalyse hat keinen eigenen Bestätigungsanspruch.

@@ -1,0 +1,11 @@
+# Lokaler Prüfplan · 13. Dezember 2026
+
+Stand nach Training, Sichtung der Splitgrößen und Prüfung der Markierungen, vor Berechnung der Abrufwerte. Kein externes Zeitregister. Das Verfahren ist explorativ.
+
+Primärkontrast auf den 244 spezifischen Testfragen aus 35 Sitzungen von QMSum ist die Differenz im mittleren Anteil der 512 Plätze mit Wörtern aus der Vereinigung aller annotierten Spannen. Die Antwortzusammenfassungen werden verworfen. Gegenüber stehen flaches BM25 und rekursives BM25 plus komprimierter JEPA-Encoder (0,25 mal standardisierter Kosinus zusätzlich zum standardisierten BM25). Gleicher Wortetat, kein Anspruch auf gleiche Rechenzeit. Bei positivem unteren Ende des zweiseitigen 95-Prozent-Intervalls sprechen die Daten für die Kombination. Liegt die Obergrenze unter null, spricht das gegen sie. Ansonsten bleibt die Frage offen.
+
+Ein Beitrag zählt mit allen Wörtern, Start und Ende einschließlich. Fenster von 128 Wörtern ab Anfang, fehlende Plätze am Ende ohne Gutschrift. Gleiche Werte bevorzugen frühere Fenster. Baum aus jeweils vier benachbarten Blöcken, oberste Ebene höchstens acht Knoten. Die besten vier je Stufe werden weiterverfolgt. Alle Knotenwerte werden in der Simulation vorab berechnet. Die gezählten Kandidaten geben allein die logische Sucharbeit an.
+
+Sekundär werden Recall, ganz verfehlte Fragen, Domänen, Zufallsnetz, dichte Suche, unkomprimierter Encoder, Kompression ohne Nachtraining sowie flache und rekursive Suche berichtet. Drei Startwerte (17, 31, 53), Mittel je Frage vor der Analyse. 10.000 gepaarte Ziehungen ganzer Sitzungen, Seed 20261213, Perzentile. Keine Korrektur für weitere Vergleiche. Keine Rückoptimierung auf dem Test.
+
+Fortentwicklung der Zuordnungsregel nur auf den 237 spezifischen Validierungsfragen. Dem flachen, standardisierten BM25 wird der standardisierte Wortanteil explizit genannter Sprecher mit Gewicht 0, 0,25, 0,5, 1 oder 2 hinzugefügt. Als zweite Stufe dient der Mittelwert des BM25 der beiden Nachbarn (am Rand null im standardisierten Raum) mit Gewicht 0, 0,25, 0,5 oder 1. Jeweils maximaler mittlerer Platzanteil, bei Gleichstand kleineres Gewicht. Negativkontrolle durch zyklisches Versetzen der Sprecheranteile um die halbe Sitzung. Festschreibung vor Test. Für Programmeinsatz wäre die Abhängigkeit von Sprechernamen zusätzlich auf neuen Daten zu prüfen.

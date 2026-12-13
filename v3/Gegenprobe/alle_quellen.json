@@ -1,0 +1,12 @@
+{
+  "dev/dialogues_001.json": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+  "dev/dialogues_002.json": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+  "test/dialogues_001.json": "fd420005cc9dc259892f541b001d9d48608bd38d",
+  "test/dialogues_002.json": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+  "sgd/dialogues_001.json": "c5dd2b6494e9a1399e73103b8ebb232aec831d07",
+  "sgd/dialogues_002.json": "5b1701632cbd64a991d933488a2284d2290858b3",
+  "sgd/dialogues_003.json": "4642cea9712f9834c5e1375f791baa16a00aa484",
+  "sgd/dialogues_004.json": "bc085333f1e21372e30d98e271bc26711fcb28bf",
+  "train/dialogues_001.json": "1ab08d377750e83493095b0eb1249df81a99ba21",
+  "train/dialogues_002.json": "d182eae43341a44ebe3807ed61e829d73dc34a84"
+}
