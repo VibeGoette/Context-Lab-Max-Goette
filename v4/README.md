@@ -1,6 +1,6 @@
 # Reproducing V4 · Versuche nachrechnen
 
-[Research note in English](../berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Forschungsnotiz auf Deutsch](../berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Sources](../QUELLEN.md)
+[Research note in English](../berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Forschungsnotiz auf Deutsch](../berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Sources](../SOURCES.md) · [Quellen](../QUELLEN.md)
 
 Der erste Abschnitt reicht für den Hauptvergleich auf beiden Stichproben. Die Befehle im Verzeichnis `v4/` ausführen. Die Texte werden bei den Anbietern abgerufen und anhand von Prüfsummen kontrolliert. Für den kurzen Test sind keine Modellgewichte und kein V3-Training nötig.
 

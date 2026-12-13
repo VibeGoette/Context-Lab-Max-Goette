@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Bitte die verwendete Fassung der Forschungsnotiz und die jeweiligen Datensätze zitieren."
-title: "Kontextlabor – Wie viel Kontext bleibt?"
+title: "Context Lab Max Goette"
 type: software
-repository-code: "https://github.com/VibeGoette/kontextlabor"
+repository-code: "https://github.com/VibeGoette/Context-Lab-Max-Goette"
 authors:
   - family-names: "Götte"
     given-names: "Max"
@@ -14,7 +14,7 @@ preferred-citation:
     - family-names: "Götte"
       given-names: "Max"
   title: "Kontextlabor – Wie viel Kontext bleibt? Welche Belege findet die Suche?"
-  url: "https://github.com/VibeGoette/kontextlabor/blob/main/berichte/Kontextlabor-V4-Forschungsnotiz.pdf"
+  url: "https://github.com/VibeGoette/Context-Lab-Max-Goette/blob/main/berichte/Kontextlabor-V4-Forschungsnotiz.pdf"
   year: 2026
   month: 12
   version: "4"

@@ -1,10 +1,12 @@
-# Kontextlabor · Wie viel Kontext bleibt?
+# Context Lab Max Goette
+
+**Kontextlabor · Wie viel Kontext bleibt?**
 
 [English](README.md) · [Research note V4](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full report V3](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf)
 
 **Max Götte · Offene Forschungsnotiz V4 · 13. Dezember 2026 · Vorläufig, ohne externes Peer-Review**
 
-[**Forschungsnotiz V4**](berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Pitch zur Ausgangsidee](berichte/Kontextlabor-V3-Pitch-Revision.pdf) · [Ausführlicher Bericht V3](berichte/Kontextlabor-2026-12-13-V3.pdf) · [Versuche nachrechnen](v4/README.md)
+[**Forschungsnotiz V4**](berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Pitch zur Ausgangsidee](berichte/Kontextlabor-V3-Pitch-Revision.pdf) · [Ausführlicher Bericht V3](berichte/Kontextlabor-2026-12-13-V3.pdf) · [Versuche nachrechnen](v4/README.md) · [Daten und Quellen](QUELLEN.md)
 
 > Die Werkstatt bestätigt das Aufmaß für Freitag. Die Kundin fragt nach Montag. Die Werkstatt schreibt „Einverstanden, wir kommen stattdessen am Montag.“ Welcher Termin gilt?
 

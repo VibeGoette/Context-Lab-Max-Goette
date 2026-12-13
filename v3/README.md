@@ -1,5 +1,7 @@
 # V3 · Historical experiments
 
+[Data and sources](../SOURCES.md) · [Daten und Quellen](../QUELLEN.md)
+
 [Full report, English](../berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Pitch, English](../berichte/Kontextlabor-V3-Pitch-EN.pdf) · [Full report, German](../berichte/Kontextlabor-2026-12-13-V3.pdf) · [Corrected pitch](../berichte/Kontextlabor-V3-Pitch-Revision.pdf)
 
 This folder preserves research code and the original plans. The retrieval scripts regenerate the selections used by V4. The upstream datasets, trained binaries, original dialogue content and English model output texts are omitted. The source experiments used separate Python 3.12 environments on Linux. Work on a copy. Fresh runs write result tables.

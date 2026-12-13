@@ -1,8 +1,10 @@
-# Kontextlabor · How much context survives?
+# Context Lab Max Goette
+
+**Kontextlabor · How much context survives?**
 
 **Max Götte · Open research note · Version 4 · 13 December 2026 · Not peer-reviewed**
 
-[**Read the V4 research note**](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full V3 report](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Five-page pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf) · [Deutsch](README.de.md)
+[**Read the V4 research note**](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full V3 report](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Five-page pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf) · [Data and sources](SOURCES.md) · [Deutsch](README.de.md)
 
 > A workshop confirms an appointment for Friday. The customer asks for Monday. The workshop replies “Agreed. We’ll come on Monday instead.” Which day is confirmed?
 
@@ -37,7 +39,7 @@ A subsequent direct search checks every candidate day in the original conversati
 
 The [replication guide](v4/README.md) shows how to run both comparisons from QMSum and ExplainMeetSum with Python 3.12. The short test needs no model weights. It computes the means, paired intervals and counts of questions that gain or lose all matches.
 
-The accompanying package mentioned on page 8 is the study’s working archive. This public edition provides the reports, study plans and code. [Datasets and models](QUELLEN.md) stay with their providers. The scripts generate measurements and model outputs locally. The original item-level AI ratings remain in the working archive.
+The accompanying package mentioned on page 8 is the study’s working archive. This public edition provides the reports, study plans and code. [Datasets and models](SOURCES.md) stay with their providers. The scripts generate measurements and model outputs locally. The original item-level AI ratings remain in the working archive.
 
 | Directory | Contents |
 |---|---|
