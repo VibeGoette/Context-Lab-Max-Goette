@@ -1,16 +1,24 @@
 # Context Lab Max Goette
 
-**Kontextlabor · Wie viel Kontext bleibt?**
+**Wie viele Belege passen in 512 Wörter?** · Max Götte · V5 · 13. Dezember 2026 · Offene Forschungsnotiz ohne externe Begutachtung
 
-[English](README.md) · [Research note V4](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full report V3](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf)
+[**V5 auf Deutsch**](berichte/Context-Lab-Max-Goette-V5-DE.pdf) · [English](README.md) · [Versuche nachrechnen](v5/README.md) · [Daten und Quellen](QUELLEN.md) · [Zitation](CITATION.cff)
 
-**Max Götte · Offene Forschungsnotiz V4 · 13. Dezember 2026 · Vorläufig, ohne externes Peer-Review**
+## Warum fehlen Belegsätze?
 
-[**Forschungsnotiz V4**](berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Pitch zur Ausgangsidee](berichte/Kontextlabor-V3-Pitch-Revision.pdf) · [Ausführlicher Bericht V3](berichte/Kontextlabor-2026-12-13-V3.pdf) · [Versuche nachrechnen](v4/README.md) · [Daten und Quellen](QUELLEN.md)
+Wir untersuchen 243 Fragen aus 35 englischsprachigen Sitzungen. Für jede Frage darf die Suche vier Blöcke mit je höchstens 128 Wörtern auswählen. Menschen haben die Sätze markiert, die die Referenzantwort stützen. Wir prüfen, wie viele zentrale Belegsätze vollständig beim Sprachmodell ankommen.
 
-> Die Werkstatt bestätigt das Aufmaß für Freitag. Die Kundin fragt nach Montag. Die Werkstatt schreibt „Einverstanden, wir kommen stattdessen am Montag.“ Welcher Termin gilt?
+| Ergebnis der erweiterten Suche | Fragen |
+|---|---:|
+| Der Auszug enthält alle zentralen Belegsätze. | **45** |
+| Eine andere Auswahl von vier Blöcken hätte alle Belege erfasst. | **131** |
+| Die Belege verteilen sich auf mehr als vier Blöcke. Keine Auswahl kann alle erfassen. | **67** |
 
-Im konstruierten [Fall 12-0-0](v4/faelle.py) antwortet das Sprachmodell in beiden Versuchen mit Freitag. Die Prüfregel lässt den Fehler durch. Der ursprüngliche Satz bestätigt den Freitag ausdrücklich. In der späteren Änderung fehlt das Wort „Aufmaß“. Genau an solchen Fällen lässt sich untersuchen, wo eine Suche endet und das Verstehen einer Zusage beginnt.
+Mit acht kürzeren Blöcken steigt die Zahl der theoretisch vollständig lösbaren Fälle von 176 auf 217. Tatsächlich sinkt die Zahl vollständiger Treffer von 45 auf 27. Eine Kombination beider Größen holt netto sechs Fälle zurück. Die ursprüngliche Regel bleibt der Vergleichsmaßstab.
+
+**Werden die Antworten besser?** Beim Wechsel von BM25 zur erweiterten Suche ändert sich ROUGE-L für FLAN-T5 um −0,145 von 100 Punkten. Das gepaarte 95-%-Intervall über Sitzungen reicht von −1,053 bis +0,776. Mit Zugriff auf menschliche Belegmarkierungen erreicht die Suche 93,43 % Abdeckung. Bei 33 Fragen fallen trotzdem beide Antwortwerte. Die [verblindete Prüfung](v5/review.md) ist vorbereitet. Menschliche Urteile stehen aus.
+
+[Forschungsnotiz V4](berichte/Kontextlabor-V4-Forschungsnotiz.pdf) · [Bericht V3](berichte/Kontextlabor-2026-12-13-V3.pdf) · [Korrigierter V3-Pitch](berichte/Kontextlabor-V3-Pitch-Revision.pdf)
 
 ## Was wir gefunden haben
 
@@ -35,25 +43,26 @@ Eine nachträglich erprobte direkte Suche in allen Belegzeilen löst inklusive k
 
 **Offen bleibt, ob Menschen die generierten Antworten zuverlässiger finden.** Die englische Belegsuche und die deutschen Terminfälle sind getrennte Versuche. Kein Verfahren ist für verbindliche Kundenzusagen validiert.
 
-## Den Hauptvergleich nachrechnen
+## Den V4-Vergleich nachrechnen
 
 Die [Anleitung](v4/README.md) zeigt, wie sich beide Stichproben mit Python 3.12 direkt aus QMSum und ExplainMeetSum auswerten lassen. Der kurze Test braucht keine Modellgewichte. Er berechnet die Anteile, die gepaarten Intervalle sowie gewonnene und verlorene Treffer.
 
-Das auf Seite 8 erwähnte Begleitpaket ist das Arbeitsarchiv der Studie. Diese öffentliche Fassung enthält die Berichte, den Code und die Prüfpläne. Die [Datensätze und Modelle](QUELLEN.md) liegen bei den Anbietern. Einzelmessungen und Modellausgaben werden lokal erzeugt. Die ursprünglichen KI-Einzelbewertungen sind im Arbeitsarchiv geblieben.
+Das auf Seite 8 von V4 erwähnte Begleitpaket ist das Arbeitsarchiv der Studie. Diese öffentliche Fassung enthält die Berichte, den Code und die Prüfpläne. Die [Datensätze und Modelle](QUELLEN.md) liegen bei den Anbietern. Einzelmessungen und Modellausgaben werden lokal erzeugt. Die ursprünglichen KI-Einzelbewertungen sind im Arbeitsarchiv geblieben.
 
 | Pfad | Inhalt |
 |---|---|
+| [v5/](v5/) | Gegenproben, generierte Antworten, optimale Belegauswahl und Prüfplan für Menschen |
 | [v4/plan.md](v4/plan.md) | Lokal festgehaltener Hauptvergleich und Entscheidungskriterien |
 | [v4/](v4/) | Auswertung, Gegenproben, Modellaufrufe und Versuchsprotokolle |
 | [v3/](v3/) | Historische Verfahren und Prüfpläne zu Kompression, Abruf und Dialogen |
 | [pruefung/](pruefung/) | Ablauf für eine noch ausstehende unabhängige menschliche Bewertung |
-| [berichte/](berichte/) | V4, ausführliche V3 und der korrigierte V3-Pitch |
+| [berichte/](berichte/) | V5, V4, ausführliche V3 und der korrigierte V3-Pitch |
 
 ## Mitwirkung und Zitation
 
 Fehlerberichte sind besonders hilfreich, wenn sie die Version, die betroffene Tabelle und eine Fallnummer enthalten. Bitte keine Kundendaten in Issues einfügen. Neue Varianten mit einer unveränderten Vergleichsmethode testen und Fehlschläge mitberichten.
 
-Götte, Max (2026). *Kontextlabor. Wie viel Kontext bleibt?* Offene Forschungsnotiz, Version 4. [Zitierangaben](CITATION.cff).
+Götte, Max (2026). *Wie viele Belege passen in 512 Wörter?* Offene Forschungsnotiz, Version 5. [Zitierangaben](CITATION.cff).
 
 Konzeption und Projektverantwortung liegen bei Max Götte. Code, Versuchsdurchführung, Auswertung und Formulierung entstanden mit KI-Unterstützung. Ein zweiter KI-Durchgang prüfte die Zahlen. Eine unabhängige menschliche Bewertung liegt noch nicht vor.
 

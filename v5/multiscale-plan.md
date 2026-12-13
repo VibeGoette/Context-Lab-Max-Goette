@@ -1,0 +1,5 @@
+# A fixed multiscale check
+
+Post hoc, after the short-block retrieval test. Eight short blocks increased the number of questions for which all evidence could fit but lowered the fraction actually recovered. Halving block size also changed the scale on which relevance and neighbors were measured.
+
+Assign each 64-word half the sum of its standardized short-block rule score and its standardized parent score (the original 128-word rule). Use weights 1 and 1 without tuning. Select the top eight halves, breaking ties toward the earlier position. Both scores use transcript text, speakers and the question only. Compare against both prior scales on both splits, resampling meetings as in protocol.md. Primary comparison is mean complete-sentence coverage versus the original rule. Record changes in questions with at least one match and all matches. This experiment evaluates retrieval only. Keep the original rule as default unless the lower bound against it is positive on both splits. Stop here regardless of outcome, with no parameter search.

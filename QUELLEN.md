@@ -6,6 +6,20 @@
 
 V3 zählt, wie viele von 512 Wortplätzen in markierten Passagen liegen. V4 misst, welcher Anteil der zentralen Belegsätze pro Frage vollständig im Auszug steht. Die beiden Prozentwerte haben unterschiedliche Bezugsgrößen. Beide Versuche verwenden denselben englischen Sitzungskorpus. Bei den deutschen Terminfragen sieht das Modell den vollständigen Verlauf.
 
+## V5 · Quellen und Gegenprüfung
+
+[Forschungsnotiz](berichte/Context-Lab-Max-Goette-V5-DE.pdf) · [Code, lokale Prüfpläne und Anleitung](https://github.com/VibeGoette/Context-Lab-Max-Goette/tree/main/v5) · [Menschliche Prüfung](v5/review.md)
+
+V5 nutzt die unten beschriebenen Teilmengen von QMSum und ExplainMeetSum, FLAN-T5-base, MiniLM und ROUGE-L. Es kommen keine externen Trainingsdaten hinzu. Die Nummern in V5 folgen der Literaturrecherche und sind unabhängig von der Zählung in V3 und V4. [1] und [2] bezeichnen die beiden Sitzungsquellen, [12] BM25. Die Ergänzungen erläutern Grenzen und künftige Vergleiche.
+
+- [3] [Liu & Xu (2023) · Learning to Rank Utterances for Query-Focused Meeting Summarization](https://aclanthology.org/2023.findings-acl.538/). Ein trainiertes Rangmodell für spätere Vergleiche.
+- [8] [Kirstein et al. (2024) · What’s under the hood](https://aclanthology.org/2024.findings-emnlp.393/). Automatische Metriken können Fehler in Sitzungszusammenfassungen übersehen. Die Aufgabe unterscheidet sich von den konkreten Fragen dieser Studie.
+- [9] [Hu et al. (2023) · MeetingBank](https://aclanthology.org/2023.acl-long.906/). Vorgeschlagene externe Quelle für Stadtratssitzungen. Keine Messungen daran.
+- [19] [Gao et al. (2023) · Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/). Grundlage für die getrennte Prüfung von Richtigkeit und Belegqualität.
+- [29] [Dror et al. (2018) · The Hitchhiker’s Guide to Testing Statistical Significance in NLP](https://aclanthology.org/P18-1128/). Hinweise zu statistischen Tests. Die konkrete Bootstrap-Auswertung über Sitzungen wurde im Projekt festgelegt.
+
+Consensus half bei der Literaturrecherche. [Wolfram Language](v5/signs.wl) prüfte Summen und Vorzeichenwahrscheinlichkeiten. Keiner der beiden Dienste erhielt Protokolle, Einzeldaten oder Modellantworten. Eine [zweite Implementierung](v5/independent.py) prüft die Rangfolgen. Eine externe Begutachtung steht aus.
+
 ## 1. Datenbasis der Versuche
 
 | Quelle | Ausschnitt und Funktion | Dateien und Kontrolle |

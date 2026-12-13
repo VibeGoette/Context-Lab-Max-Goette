@@ -1,16 +1,24 @@
 # Context Lab Max Goette
 
-**Kontextlabor · How much context survives?**
+**How much evidence fits in 512 words?** · Max Götte · V5 · 13 December 2026 · Open research note, not peer-reviewed
 
-**Max Götte · Open research note · Version 4 · 13 December 2026 · Not peer-reviewed**
+[**Read V5 in English**](berichte/Context-Lab-Max-Goette-V5-EN.pdf) · [Deutsch](README.de.md) · [Reproduce the experiments](v5/README.md) · [Data and sources](SOURCES.md) · [Cite](CITATION.cff)
 
-[**Read the V4 research note**](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full V3 report](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Five-page pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf) · [Data and sources](SOURCES.md) · [Deutsch](README.de.md)
+## Where do the missing sentences go?
 
-> A workshop confirms an appointment for Friday. The customer asks for Monday. The workshop replies “Agreed. We’ll come on Monday instead.” Which day is confirmed?
+We asked 243 questions about 35 English meetings. For each question, a search method could return four blocks of up to 128 words. People had marked the central sentences supporting the reference response. We checked which of those sentences reached the generator in full.
 
-In [case 12-0-0](v4/faelle.py), the language model answers Friday in both runs. The verification rule accepts it. The first message explicitly confirms the appointment. The last message changes the day without naming the service again. The word “instead” carries the information the rule misses.
+| What happened with the enhanced rule | Questions |
+|---|---:|
+| The excerpt contained every central evidence sentence. | **45** |
+| A different selection of four blocks could have covered them all. | **131** |
+| The evidence spanned more than four blocks, so no selection could cover it all. | **67** |
 
-Kontextlabor studies how much evidence a search system preserves and whether that evidence leads to a correct answer.
+Eight shorter blocks raised the number of questions for which complete coverage was possible from 176 to 217. In practice, complete coverage fell from 45 to 27. Combining the two scales recovered six cases on net. The original rule remains the reference.
+
+**Do the answers improve?** In normal use, the enhanced search changed FLAN-T5’s ROUGE-L score by −0.145 points out of 100, with a paired 95% meeting interval from −1.053 to +0.776. An annotation-informed oracle raised coverage to 93.43%, yet both answer metrics fell on 33 questions. The [blinded review](v5/review.md) is prepared. No human scores have been collected.
+
+[Previous V4 note](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Full V3 report](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Corrected V3 pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf)
 
 ## A result that changed the direction of the project
 
@@ -35,15 +43,16 @@ A subsequent direct search checks every candidate day in the original conversati
 
 **Whether independent reviewers would rate the answers more highly remains open.** The English retrieval experiment and the German decision test examine separate stages. Neither validates a system for committing to customer appointments.
 
-## Reproduce the main comparison
+## Reproduce the V4 comparison
 
 The [replication guide](v4/README.md) shows how to run both comparisons from QMSum and ExplainMeetSum with Python 3.12. The short test needs no model weights. It computes the means, paired intervals and counts of questions that gain or lose all matches.
 
-The accompanying package mentioned on page 8 is the study’s working archive. This public edition provides the reports, study plans and code. [Datasets and models](SOURCES.md) stay with their providers. The scripts generate measurements and model outputs locally. The original item-level AI ratings remain in the working archive.
+The accompanying package mentioned on page 8 of V4 is the study’s working archive. This public edition provides the reports, study plans and code. [Datasets and models](SOURCES.md) stay with their providers. The scripts generate measurements and model outputs locally. The original item-level AI ratings remain in the working archive.
 
 | Directory | Contents |
 |---|---|
-| [berichte](berichte/) | V4 research note, V3 report and corrected V3 pitch in English and German |
+| [berichte](berichte/) | V5 and V4 research notes, V3 report and corrected V3 pitch in English and German |
+| [v5](v5/) | New countertests, generated answers, optimal evidence selection and human review design |
 | [v4](v4/) | [Study plan](v4/plan.md), retrieval comparisons, decision tests, scripts and replication instructions |
 | [v3](v3/) | Earlier experiments on compression, retrieval, generation and dialogue state |
 | [pruefung](pruefung/) | Protocol and packet generator for independent human review, still pending |
@@ -54,7 +63,7 @@ The English editions preserve the original measurements. Examples from the Germa
 
 For corrections, include the version, table or script, and case ID. Please keep private transcripts and customer data out of issues. For new experiments, retain an unchanged comparator and report unsuccessful attempts.
 
-Götte, Max (2026). *Kontextlabor. How much context survives?* Open research note, version 4. [Citation metadata](CITATION.cff).
+Götte, Max (2026). *How much evidence fits in 512 words?* Open research note, version 5. [Citation metadata](CITATION.cff).
 
 Max Götte led the project. AI assisted with code, experiments, analysis and writing. A second AI pass checked the calculations. Independent human review is pending.
 

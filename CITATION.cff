@@ -6,16 +6,16 @@ repository-code: "https://github.com/VibeGoette/Context-Lab-Max-Goette"
 authors:
   - family-names: "Götte"
     given-names: "Max"
-version: "4.0.0"
+version: "5.0.0"
 license: MIT
 preferred-citation:
   type: report
   authors:
     - family-names: "Götte"
       given-names: "Max"
-  title: "Kontextlabor – Wie viel Kontext bleibt? Welche Belege findet die Suche?"
-  url: "https://github.com/VibeGoette/Context-Lab-Max-Goette/blob/main/berichte/Kontextlabor-V4-Forschungsnotiz.pdf"
+  title: "Wie viele Belege passen in 512 Wörter?"
+  url: "https://github.com/VibeGoette/Context-Lab-Max-Goette/blob/main/berichte/Context-Lab-Max-Goette-V5-DE.pdf"
   year: 2026
   month: 12
-  version: "4"
+  version: "5"
   license: CC-BY-4.0

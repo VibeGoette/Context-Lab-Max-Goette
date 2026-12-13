@@ -6,6 +6,20 @@
 
 V3 counts how many of 512 word positions fall inside annotated passages. V4 asks what fraction of the central evidence sentences each excerpt contains in full. The two percentages measure different things. Both experiments reuse the same English meeting corpus. The German scheduling experiment gives the model the entire conversation.
 
+## V5 · Sources and validation
+
+[Research note](berichte/Context-Lab-Max-Goette-V5-EN.pdf) · [Implementation, local protocols and reproduction guide](https://github.com/VibeGoette/Context-Lab-Max-Goette/tree/main/v5) · [Human review plan](v5/review.md)
+
+V5 reuses the QMSum and ExplainMeetSum splits below, the original FLAN-T5-base model, MiniLM and ROUGE-L. It introduces no external training data. The source numbers in V5 follow the literature review and are independent of V3 and V4 numbering. [1] and [2] identify the two meeting corpora. [12] identifies BM25. The following additions explain the limits and future comparisons.
+
+- [3] [Liu & Xu (2023) · Learning to Rank Utterances for Query-Focused Meeting Summarization](https://aclanthology.org/2023.findings-acl.538/). A learned ranker to compare against in future work.
+- [8] [Kirstein et al. (2024) · What’s under the hood](https://aclanthology.org/2024.findings-emnlp.393/). Automatic evaluation of meeting summaries can miss errors. The task differs from the specific questions here.
+- [9] [Hu et al. (2023) · MeetingBank](https://aclanthology.org/2023.acl-long.906/). Proposed independent source of city council meetings. No results reported on it.
+- [19] [Gao et al. (2023) · Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/). Background on separating correctness and citation quality.
+- [29] [Dror et al. (2018) · The Hitchhiker’s Guide to Testing Statistical Significance in NLP](https://aclanthology.org/P18-1128/). Statistical testing guidance. The particular meeting bootstrap is a project design decision.
+
+Consensus aided the search. [Wolfram Language](v5/signs.wl) verified aggregate arithmetic and sign probabilities. Neither service was given transcripts, per-question data or individual responses. The [independent program](v5/independent.py) checks ranking agreement. No external peer review is implied.
+
 ## 1. Data used in each experiment
 
 | Source | Sample and role | Files and checks |
