@@ -1,5 +1,20 @@
 # Context Lab Max Goette
 
+## When should a second search run? · V10.12
+
+Max Götte · 14 December 2026 · Open research note, pending external review
+
+[German report](berichte/Kontextlabor-2026-12-14-V10.12.pdf) · [Code and results](v10.12/README.md) · [Experiment ZIP](v10.12/Kontextlabor-Experimente-2026-12-14-V10.12.zip) · [Deutsch](README.de.md) · [Data and licenses](SOURCES.md)
+
+We tested 1,527 questions across ten long LoCoMo dialogues. Each excerpt contains exactly 512 words. The search combines two rankings only when the first four blocks score close to the next four. It retrieved at least one complete annotated turn for **969 questions**, compared with 902 under the earlier rule and an expected 925.25 under random switching at the same frequency. The [test plan](https://github.com/VibeGoette/Context-Lab-Max-Goette/blob/a9ed342aa8ee35c4b4b7c072603d0a17c5ac2aa6/v10.12/Pruefplan.md) predates scoring.
+
+A simpler fallback to BM25 reached 955 in a follow-up check. The difference of 0.92 percentage points has a 95% dialogue bootstrap interval from −0.63 to +2.49. The specific benefit of neural retrieval remains uncertain. For questions with multiple annotated turns, only 62 of 405 excerpts contained all of them. Generated answers were outside this test.
+
+[Previous experiment on QMSum, V10.11](v10.11/README.md) · [Report](berichte/Kontextlabor-2026-12-14-V10.11.pdf). V10.11 measured the share of annotated words. Its percentages and the V5 sentence results answer different questions.
+
+## Earlier study · V5
+
+
 **How much evidence fits in 512 words?** · Max Götte · V5 · 13 December 2026 · Open research note, not peer-reviewed
 
 [**Read V5 in English**](berichte/Context-Lab-Max-Goette-V5-EN.pdf) · [Deutsch](README.de.md) · [Reproduce the experiments](v5/README.md) · [Data and sources](SOURCES.md) · [Cite](CITATION.cff)

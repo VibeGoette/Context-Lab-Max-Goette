@@ -1,5 +1,14 @@
 # Context Lab Max Goette · Data and sources
 
+## V10.12 and V10.11 · 14 December 2026
+
+- [LoCoMo paper](https://aclanthology.org/2024.acl-long.747/) and [Snap Research dataset](https://github.com/snap-research/locomo), data/locomo10.json. The [CC BY-NC 4.0 terms](v10.12/LoCoMo-LICENSE.txt) apply to the derived LoCoMo records, including turn offsets and numerical annotations. No transcripts or reference answers are bundled.
+- [QMSum paper](https://aclanthology.org/2021.naacl-main.472/) and [Yale-LILY source](https://github.com/Yale-LILY/QMSum) for V10.11 and for the V10.12 switching threshold. The threshold uses retrieval scores only.
+- [BGE-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5) and [reciprocal rank fusion](https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf). [V10.12 checksums](v10.12/input.sha256) · [V10.11 checksums](v10.11/input.sha256) · [Reproduction steps](v10.12/README.md).
+
+## Earlier source list
+
+
 [Deutsch](QUELLEN.md) · [Study overview](README.md) · [V3 methods](v3/README.md) · [Reproduce V4](v4/README.md)
 
 **Max Götte · 13 December 2026** · [Full report V3](berichte/Kontextlabor-V3-Research-Report-EN.pdf) · [Research note V4](berichte/Kontextlabor-V4-Research-Note-EN.pdf) · [Corrected pitch](berichte/Kontextlabor-V3-Pitch-EN.pdf)

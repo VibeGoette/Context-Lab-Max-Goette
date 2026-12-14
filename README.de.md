@@ -1,5 +1,20 @@
 # Context Lab Max Goette
 
+## Wann lohnt sich die zweite Suche? · V10.12
+
+Max Götte · 14. Dezember 2026 · Offene Forschungsnotiz ohne externe Begutachtung
+
+[Bericht](berichte/Kontextlabor-2026-12-14-V10.12.pdf) · [Code und Ergebnisse](v10.12/README.md) · [Versuchspaket](v10.12/Kontextlabor-Experimente-2026-12-14-V10.12.zip) · [English](README.md) · [Daten und Lizenzen](QUELLEN.md)
+
+Der neue Test umfasst 1.527 Fragen aus zehn langen LoCoMo-Dialogen. Jeder Auszug enthält genau 512 Wörter. Nur bei geringem Abstand zwischen den ersten und den folgenden vier Blöcken kombiniert die Suche zwei Ranglisten. Bei **969 Fragen** gelangt mindestens ein vollständiger markierter Beitrag in den Auszug. Die frühere Regel schafft 902, gleich häufiges zufälliges Umschalten im Mittel 925,25. Der [Prüfplan](https://github.com/VibeGoette/Context-Lab-Max-Goette/blob/a9ed342aa8ee35c4b4b7c072603d0a17c5ac2aa6/v10.12/Pruefplan.md) lag vor der Auswertung vor.
+
+Der nachträgliche Wechsel zu BM25 schafft 955 Treffer. Die Differenz von 0,92 Prozentpunkten hat ein 95-%-Intervall von −0,63 bis +2,49. Wie viel das neuronale Modell zusätzlich bringt, bleibt offen. Bei mehreren markierten Beiträgen sind nur in 62 von 405 Fällen alle enthalten. Die Qualität erzeugter Antworten wurde hier nicht gemessen.
+
+[Vorversuch mit QMSum, V10.11](v10.11/README.md) · [Bericht](berichte/Kontextlabor-2026-12-14-V10.11.pdf). V10.11 zählte markierte Wörter, V5 zentrale Belegsätze. Die Prozentwerte sind daher nicht direkt vergleichbar.
+
+## Frühere Arbeit · V5
+
+
 **Wie viele Belege passen in 512 Wörter?** · Max Götte · V5 · 13. Dezember 2026 · Offene Forschungsnotiz ohne externe Begutachtung
 
 [**V5 auf Deutsch**](berichte/Context-Lab-Max-Goette-V5-DE.pdf) · [English](README.md) · [Versuche nachrechnen](v5/README.md) · [Daten und Quellen](QUELLEN.md) · [Zitation](CITATION.cff)
