@@ -1,0 +1,13 @@
+split,local_hit,bge_hit,mix_miss,mix_hit
+test,0,0,30,2
+test,0,1,11,9
+test,1,0,10,21
+test,1,1,2,159
+val,0,0,33,3
+val,0,1,15,20
+val,1,0,5,19
+val,1,1,0,142
+train,0,0,123,11
+train,0,1,46,59
+train,1,0,32,76
+train,1,1,5,743

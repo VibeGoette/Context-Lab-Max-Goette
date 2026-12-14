@@ -1,0 +1,3 @@
+# Ergänzung vor Sichtung der neuen Ergebnisse · 14.12.2026
+
+Die Berechnung der Encoderwerte läuft. Alle Sitzungen enthalten mindestens vier vollständige Blöcke. Um die tatsächliche Auszugslänge anzugleichen, entfernen wir in einem sekundären Vergleich für jedes Verfahren den unvollständigen Schlussblock vor der Rangbildung. Sämtliche Blockwerte aus dem ursprünglichen Index bleiben unverändert, auch die Nachbarschaft am Textende. Die beiden Ränge für die Fusion werden über die verbleibenden Kandidaten neu bestimmt. Kein Ausschluss von Fragen. Zusätzlich wird die tatsächlich belegte Wortzahl im ursprünglichen Vergleich dokumentiert. Das Hauptkriterium bleibt unverändert. Konfidenzintervalle verwenden dieselben Ziehungen wie im Haupttest.
